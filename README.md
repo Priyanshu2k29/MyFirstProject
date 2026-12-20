@@ -1,4 +1,5 @@
 # MyFirstProject
 This is my first project on Github.
 <br>
-Author - priyanshu Patel
+Author - Priyanshu Patel
+Language - CSS
